@@ -4,6 +4,10 @@
 
 VAIQEN is an early-stage research and engineering initiative exploring reliable, accessible computing and AI. This repository is the public home for independently developed community utilities, reproducibility examples, and documentation that can be shared without disclosing VAIQEN's private technology.
 
+## Explore AI resources
+
+Browse our [public AI resource discovery guide](AI-RESOURCES.md) or visit the [VAIQEN Model Hub](https://models.vaiqen.com/discover/?utm_source=github&utm_medium=referral&utm_campaign=organic_growth) for daily discoveries, free compute resources, original publisher links and the weekly Knowledge Digest.
+
 ## Available now
 
 ### Artifact Check
